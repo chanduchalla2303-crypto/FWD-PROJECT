@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title style="font-size: xx-large;font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;"> I'm Boya Dinesh - Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+     header
+            {
+                background-color: rgb(0, 43, 66);
+                color: #fff;
+                text-align: center;
+            }
+            footer
+            {
+                background-color: rgb(87, 8, 4);
+                color: #fff;
+                text-align: center;
+            }
+            img
+            {
+                align-items: center;
+
+            }
+             aside
+            {
+                flex: 1;
+                background-color: rgba(158,100,125,0.2);
+                padding: 10px;
+                margin-left: 10px;
+            }
+            .id-photo
+        {
+            width: 110px;
+            height: 110px;
+            border-radius: 50%;
+            margin: 15px auto;
+            object-fit: cover;
+            border: 2px solid #5e1a1a;
+        }
+  </style>
+</head>
+<body>
+  <header>
+    <h1 style="font-size: xx-large;font-family: Georgia, 'Times New Roman', Times, serif; color: rgb(255, 255, 255);">I'm Boya Dinesh</h1>
+    <p>Web Developer | Designer | Tech Enthusiast</p>
+  </header>
+
+  <main class="container">
+    <section class="photo-section">
+      <figure>
+      <img src="Karthik.jpg"  alt="Sorry for inconvienience"  height="200px" width="200px" class="id-photo"/>
+      <figcaption style="font-size: xx-large;">My profile</figcaption>
+      </figure>
+    </section>
+
+    <section class="bio-section">
+      <h2>About Me</h2>
+      <p style="font-size: x-large;font-family: Georgia, 'Times New Roman', Times, serif;">
+        Hello! I'm Boya Dinesh,pursuing B.Tech from KL University a passionate web developer with a knack for creating clean,
+        user-friendly websites. I specialize in front-end development and love bringing
+        ideas to life through code and design.
+      </p>
+    </section>
+    <section class="social-section">
+      <aside>
+      <h2 style="font-size: x-large;font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;">Know about Me</h2>
+      <p><button>
+        <li><a href="https://www.instagram.com/_yoga__111__?igsh=ejRocmQ4ODk0MWp4" target="_blank">LinkedIn</a></li></button></p>
+        <p><button>
+        <li><a href="https://www.instagram.com/advaith_suhas_?igsh=cGlhMnM4YWI1YTVt" target="_blank">Twitter</a></li>
+        </button>
+      </p>
+      <p><button>
+      <li><a href="https://www.instagram.com/dhanush_chowdary999?igsh=MTg3bHR6bTFjNzdtbQ==" target="_blank">instagram</a></li></button></p>
+      <p><button>
+        <li><a href="https://www.youtube.com/live/x6fAIdwTJcU?si=KocMr7QHE7KUTwKr" target="_blank">youtube</a></li></button></p>
+      </aside>
+    </section>
+  </main>
+
+  <footer>
+    <p style="font-family: 'Times New Roman', Times, serif;font-size: x-large;">&copy; 2025 Boya Dinesh. All rights reserved.</p>
+  </footer>
+</body>
+</html>
